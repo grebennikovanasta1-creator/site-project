@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мур-мур кафе</title>
+    <link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="Логотип">
+                <span class="logo-text">мур-мур кафе</span>
+            </div>
+
+            <nav class="nav">
+                <a href="#menu">Меню</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <button class="burger-btn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Первый Экран(общий блок 847px) -->
+    <div class="first-screen">
+
+        <!-- Первый экран -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">КОТО-КАФЕ В САМОМ СЕРДЦЕ ЧЕЛЯБИНСКА</p>
+                
+                <h1>
+                    Даже самое маленькое из кошачьих - <span>совершенство</span>
+                </h1>
+
+                
+                <p class="description">
+                    Милые кошки, хороший кофе и тёплая выпечка. Приходите за своей маленькой паузой.
+                </p>
+                
+                <a href="#menu" class="btn">Посмотреть меню ↗</a>
+
+                <div class="hero-note">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#AF573D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="4" r="2"/>
+                        <circle cx="18" cy="8" r="2"/>
+                        <circle cx="20" cy="16" r="2"/>
+                        <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>
+                    </svg>
+                    <span>У нас всегда найдётся тот, кто вам рад</span>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="murka.png" alt="Кот Мурка">
+                <!-- Фраза "Листайте неспешно" -->
+                <a href="#!" class="scroll-down">Листайте неспешно ↓</a>
+            </div>
+        </section>
+
+        <!-- Блок и преимуществами -->
+        <section id="features" class="features">
+            <div class="features-container">
+                <div class="feature-item">
+                    <img src="starlogo.png" alt="иконка" class="icon-img">
+                    <p>Кофе из свежеобжаренных зёрен</p>
+                </div>
+                
+                <div class="feature-item">
+                    <img src="starlogo.png" alt="иконка" class="icon-img">
+                    <p>Выпечка каждое утро</p>
+                </div>
+                
+                <div class="feature-item">
+                    <img src="starlogo.png" alt="иконка" class="icon-img">
+                    <p>Мягкие лапки и тёплые встречи</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Второй экроан -->
+    <section id="menu" class="menu">
+        <div class="menu-container">
+            
+            <!-- Верхняя часть: заголовок и подпись справа -->
+            <div class="menu-header">
+                <div class="menu-title-block">
+                    <p class="subtitle">МЕНЮ · МАЛЕНЬКИЕ РАДОСТИ</p>
+                    <h2>Что-то вкусное к мурчанию</h2>
+                </div>
+                <p class="menu-intro">
+                    Готовим то, что любим сами. Просто, с заботой<br>и из хороших продуктов.
+                </p>
+            </div>
+
+            <!-- Сетка из 3 карточек -->
+            <div class="menu-grid">
+                
+                <!-- Карточка 1 -->
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="latte-cotte.png" alt="Латте Мягкие лапки">
+                    </div>
+                    <div class="menu-card-top">
+                        <h3>Латте «Мягкие лапки»</h3>
+                        <span class="menu-price">290 ₽</span>
+                    </div>
+                    <p class="menu-desc">
+                        Двойной эспрессо, нежное молоко и облачко молочной пенки.
+                    </p>
+                    <span class="menu-weight">250 мл</span>
+                </article>
+
+                <!-- Карточка 2 -->
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="jelly cat.png" alt="Желе Котя с ягодами">
+                    </div>
+                    <div class="menu-card-top">
+                        <h3>Желе «Котя» с ягодами</h3>
+                        <span class="menu-price">250 ₽</span>
+                    </div>
+                    <p class="menu-desc">
+                        Лёгкое ягодное желе. Напоминает о лете даже в самый хмурый день.
+                    </p>
+                    <span class="menu-weight">150 г</span>
+                </article>
+
+                <!-- Карточка 3 -->
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="supchik.png" alt="Суп овощной с курицей">
+                    </div>
+                    <div class="menu-card-top">
+                        <h3>Суп овощной с курицей</h3>
+                        <span class="menu-price">420 ₽</span>
+                    </div>
+                    <p class="menu-desc">
+                        Сытный овощной супчик с курицей и рисовыми котятами.
+                    </p>
+                    <span class="menu-weight">310 г</span>
+                </article>
+
+            </div>
+
+            <!-- Нижняя панель с примечаниями -->
+            <div class="menu-footer">
+                <p>Любой кофе приготовим на растительном молоке <span>+60 ₽</span></p>
+                <a href="#contacts" class="menu-seasonal">О сезонных вкусах спросите у бариста ↗</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Третий экран -->
+    <section id="reviews" class="reviews">
+        <div class="reviews-container">
+
+            <!-- Верхняя часть: заголовок и фраза справа -->
+            <div class="reviews-header">
+                <div class="reviews-title-block">
+                    <p class="subtitle">ОТЗЫВЫ НАШИХ ГОСТЕЙ</p>
+                    <h2>К нам приходят.<br>И возвращаются.</h2>
+                </div>
+                <p class="reviews-badge">
+                    <img src="heart.png" alt="" class="reviews-heart">
+                    <span>Спасибо за тепло</span>
+                </p>
+            </div>
+
+            <!-- Сетка с отзывами -->
+            <div class="reviews-grid">
+
+                <!-- Отзыв 1 -->
+                <article class="review-card">
+                    <img src="five stars.png" alt="5 звёзд" class="review-stars">
+                    <blockquote class="review-text">
+                        «Атмосфера и коти просто супер! Рада, что в нашем городе появилось такое место)»
+                    </blockquote>
+                    <div class="review-author">
+                        <img src="Nastik avatar.png" alt="Анастасия Г." class="review-avatar">
+                        <div class="review-author-info">
+                            <span class="review-name">Анастасия Г.</span>
+                            <span class="review-date">Октябрь 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Отзыв 2 -->
+                <article class="review-card">
+                    <img src="five stars.png" alt="5 звёзд" class="review-stars">
+                    <blockquote class="review-text">
+                        «Очень домашнее место. Тихая, спокойная музыка, ласковые коты. Буду заходить чаще!»
+                    </blockquote>
+                    <div class="review-author">
+                        <img src="Vika avatar.png" alt="Виктория С." class="review-avatar">
+                        <div class="review-author-info">
+                            <span class="review-name">Виктория С.</span>
+                            <span class="review-date">Октябрь 2026</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Четвертый экран(контакты) -->
+    <section id="contacts" class="contacts">
+        <div class="contacts-container">
+
+            <!-- Левая колонка: надпись, фото и подпись снизу -->
+            <div class="contacts-left">
+                <p class="subtitle">КОНТАКТЫ</p>
+
+                <div class="contacts-photo">
+                    <img src="cat-contacts.png" alt="Интерьер Мур-мур кафе">
+                </div>
+
+                <div class="contacts-caption">
+                    <img src="mark.png" alt="" class="contacts-mark">
+                    <span>Тихий уголок в большом городе</span>
+                </div>
+            </div>
+
+            <!-- Правая колонка: заголовок, описание, адрес, телефон и режим работы -->
+            <div class="contacts-right">
+                <h2>Заходите.<br>Мы вам рады.</h2>
+
+                <p class="contacts-desc">
+                    За углом от шумных улиц — ваш столик у окна, чашка любимого кофе и немного мурчания.
+                </p>
+
+                <div class="contacts-info">
+                    <div class="contacts-item">
+                        <span class="contacts-label">НАШ АДРЕС</span>
+                        <p class="contacts-value">Челябинск, ул. Мурлыкина, 7</p>
+                    </div>
+
+                    <div class="contacts-row">
+                        <div class="contacts-item">
+                            <span class="contacts-label">ТЕЛЕФОН</span>
+                            <a href="tel:+78005553535" class="contacts-value">+7 (800) 555-35-35</a>
+                        </div>
+
+                        <div class="contacts-item">
+                            <span class="contacts-label">ВРЕМЯ РАБОТЫ</span>
+                            <p class="contacts-value">Ежедневно · 10:00–21:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contacts-note">
+                    <!-- Лапка из первого экрана -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#AF573D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="4" r="2"/>
+                        <circle cx="18" cy="8" r="2"/>
+                        <circle cx="20" cy="16" r="2"/>
+                        <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>
+                    </svg>
+                    <p>Коты здесь дома. Пожалуйста, не будите их —<br>они сами придут знакомиться.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+        <!-- Подвал(с детишками)(Footer) -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Верхняя строка: логотип, слоган и кнопка «Наверх» -->
+            <div class="footer-top">
+                <a href="#" class="footer-logo">
+                    <img src="logo.png" alt="Логотип Мур-Мур Кафе">
+                    <span>Мур-Мур Кафе</span>
+                </a>
+
+                <p class="footer-slogan">Маленькое место для большого тепла.</p>
+
+                <a href="#" class="footer-top-btn">
+                    <span>Наверх</span>
+                    <img src="ToTheTopOfThePage.png" alt="Наверх"> 
+                </a>
+
+            </div>
+
+            <!-- Нижняя строка: копирайт, город и пожелание -->
+            <div class="footer-bottom">
+                <p>© 2026 «Мур-Мур Кафе»</p>
+                <p>Кото-кафе · Челябинск</p>
+                <p>До встречи за чашечкой</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
